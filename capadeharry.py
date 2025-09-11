@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-# Captura de video desde la cámara
+# Captura de video desde la cámara jejejejej hola mundo segundo commit 
 cap = cv2.VideoCapture(0)
 # Permitir que la cámara se estabilice
 cv2.waitKey(2000)
